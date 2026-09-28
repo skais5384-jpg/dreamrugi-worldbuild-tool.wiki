@@ -22,6 +22,6 @@
 
 ## 자동 업데이트나 Microsoft Store 설치가 있나요?
 
-현재 앱 내 자동 업데이트와 Store 배포는 제공하지 않습니다. 공개된 시험판은 [Releases](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool/releases)에서 확인합니다. 설치 EXE의 Windows Authenticode는 미서명이며 updater 서명은 별도의 파일 검증 수단입니다.
+현재 앱 내 자동 업데이트와 Store 배포는 제공하지 않습니다. 공개된 [v0.1.0 Windows x64 시험판](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool/releases/tag/v0.1.0)을 내려받아 수동 설치합니다. 설치 EXE의 Windows Authenticode는 미서명이며 updater 서명은 별도의 파일 검증 수단입니다.
 
 [[시작하기]] · [[Home]] · [README](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool)

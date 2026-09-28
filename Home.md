@@ -7,4 +7,4 @@
 - [소개와 소스](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool)
 - [Releases](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool/releases)
 
-현재 첫 0.1.0 시험판 배포 준비 중입니다. 아직 일반 사용자 설치 다운로드는 없습니다. 이 Wiki는 사용 안내이며 제품 source의 main branch와 별도로 관리합니다.
+현재 [v0.1.0 Windows x64 시험판](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool/releases/tag/v0.1.0)을 공개했습니다. [설치 파일](https://github.com/skais5384-jpg/dreamrugi-worldbuild-tool/releases/download/v0.1.0/Dreamrugi.Worldbuild.Tool_0.1.0_x64-setup.exe)을 내려받아 수동 설치할 수 있습니다. 무료 공개 시험판이며 정식/stable 배포는 아닙니다. 이 Wiki는 사용 안내이며 제품 source의 main branch와 별도로 관리합니다.
